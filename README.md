@@ -72,8 +72,11 @@ The analysis helps businesses understand customer value, identify potential chur
 i am inspire by mansi 
 
 
-![RFM Analysis](<img width="1246" height="785" alt="Screenshot 2026-12-16 155642" src="https://github.com/user-attachments/assets/72387bbb-83da-4840-8b00-590475c0e68e" />
-)
+### 1. Business Overview Dashboard
 
-![Business Overview]([screenshots/business-overview.png](https://github.com/vidhanti-abhishek/IKEA-Customer-RFM-Analysis/blob/main/Screenshot%202026-12-16%20155642.png))
+![Business Overview](https://github.com/vidhanti-abhishek/IKEA-Customer-RFM-Analysis/blob/main/Screenshot%202026-12-16%20155642.png)
+
+### 2. RFM Analysis Dashboard
+
+![RFM Analysis](https://github.com/vidhanti-abhishek/IKEA-Customer-RFM-Analysis/blob/main/Screenshot%202026-12-16%20155627.png)
 
